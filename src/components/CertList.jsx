@@ -4,7 +4,7 @@ import './CertList.css';
 
 export default function CertList() {
   const [certs, setCerts] = useState([]);
-  const API = 'https://minimongodb-c5tx.onrender.com';
+  const API = 'https://minimongodb-c5tx.onrender.com/api/certs';
 
   useEffect(() => {
     axios.get(API).then(res => setCerts(res.data)).catch(err => console.error(err));

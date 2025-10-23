@@ -7,7 +7,7 @@ export default function CertForm() {
   const [issuer, setIssuer] = useState('');
   const [publicUrl, setPublicUrl] = useState('');
   const [loading, setLoading] = useState(false);
-  const API = 'https://minimongodb-c5tx.onrender.com';
+  const API = 'https://minimongodb-c5tx.onrender.com/api/certs';
 
   const submit = async (e) => {
     e.preventDefault();
